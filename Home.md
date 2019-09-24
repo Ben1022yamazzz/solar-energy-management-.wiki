@@ -658,7 +658,7 @@ href="このレポジトリに入っているExcelファイルはoffice2019で�
    Name="Smart Link Error"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -723,7 +723,7 @@ href="このレポジトリに入っているExcelファイルはoffice2019で�
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
